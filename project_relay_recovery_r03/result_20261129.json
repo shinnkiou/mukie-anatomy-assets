@@ -1,0 +1,27 @@
+{
+  "project": "PROJECT RELAY",
+  "run": "R03-20261129",
+  "status": "ISOLATED_GUARD_TEST_PASS",
+  "supabase": "INACTIVE",
+  "source_blob": "0ba5a298bfe97d4aa3904106dde75f02a4e8514a",
+  "old_ci_rerun": "403: over one month old",
+  "test_environment": "isolated temporary directory, ChatGPT container, no Windows or cloud transport",
+  "test_scope": "reproduction of two legacy failure modes and eight candidate guard checks; not full original runner execution",
+  "test_results": {
+    "legacy_job_root_escapes_scope": true,
+    "candidate_rejects_escape": true,
+    "candidate_rejects_negative_limit": true,
+    "candidate_rejects_bool_limit": true,
+    "duplicate_rejected_preserved": true,
+    "legacy_crc_accepts_empty": true,
+    "candidate_rejects_empty": true,
+    "candidate_accepts_valid_zip": true,
+    "candidate_rejects_missing_member": true,
+    "candidate_fresh_claim": true
+  },
+  "candidate_commit": "891d8a5ebdd47bc752ae1143f9a42f7314b5a5e4",
+  "candidate_blob": "8d5d0afba79a8fd8a5c87bba36dfdb0947b5e725",
+  "production_changed": false,
+  "windows_launched": false,
+  "next_action": "Review and integrate candidate guard on recovery branch only; independently validate required outputs before SUCCESS, add lifecycle regressions, run fresh isolated CI if authorized and supported. Do not resume inactive Supabase or old Windows queues."
+}
