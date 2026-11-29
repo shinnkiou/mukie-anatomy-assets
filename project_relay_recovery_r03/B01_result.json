@@ -1,0 +1,14 @@
+{
+  "status": "IMPLEMENTED_NOT_EXECUTED",
+  "historical_ci": [
+    33269770045,
+    33283376812
+  ],
+  "candidate_commit": "696e90e362c43e5794fbb2abc8a3195d916a70e0",
+  "candidate_blob": "4d03a97c6da3e9bc60a783395d4ba81e81a4864e",
+  "test_commit": "3d5a86b04d816578153abdd5540fe2df466136cf",
+  "test_blob": "958db73ba54bd8ba39a679cba4936c39f65cf0fd",
+  "readback": "both exact",
+  "drive": "folder creation rejected by connector: direct service account required",
+  "next_action": "Execute eight candidate tests in isolated Python environment; inspect repair hint zero-byte behavior, manifest coverage and lease/STOP/resume separately. Sync to Drive via supported authorized folder write. No production changes."
+}
