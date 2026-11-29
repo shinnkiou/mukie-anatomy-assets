@@ -1,0 +1,35 @@
+{
+  "project": "PROJECT RELAY / UKIE AI BRIDGE",
+  "status": "PHYSICAL_DEVICE_STATUS_PASS",
+  "job_id": "0821ce1d-42bc-4ffe-9d78-123a9e795338",
+  "job_key": "RELAY_RECOVERY_DEVICE_STATUS_20261129_R01",
+  "action": "device_status",
+  "worker_version": "0.18.2-p0.18.2",
+  "requested_at": "2026-11-29T13:02:29.185009Z",
+  "started_at": "2026-11-29T13:02:33.148867Z",
+  "completed_at": "2026-11-29T13:02:33.974Z",
+  "attempt_no": 1,
+  "error_code": null,
+  "queue_seconds": 3.963858,
+  "execution_seconds": 0.825133,
+  "events": [
+    "WORKER_CLAIMED",
+    "WORKER_COMPLETED"
+  ],
+  "result_readback": {
+    "type": "object",
+    "platform": "Windows 11",
+    "python": "3.12.10",
+    "logical_cpu_count": 12,
+    "blender_version": "4.2.23",
+    "blender_return_code": 0,
+    "memory_total_bytes": 17047375872,
+    "memory_available_bytes": 2200449024,
+    "memory_load_percent": 87,
+    "gpu_status": "P1_NOT_IMPLEMENTED"
+  },
+  "heartbeat_after_completion": "2026-11-29T13:03:16.687Z",
+  "heartbeat_age_seconds": 2,
+  "scope": "Existing device_status only; no arbitrary execution, new rendering, or credential change",
+  "next_action": "Review existing narrowly scoped capabilities; preserve current successful worker. Validate resource budget before physical Blender trial. No stale jobs or other worker launches."
+}
