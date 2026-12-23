@@ -1,8 +1,8 @@
 {
   "schema_version": "relay-research-result-v1",
-  "run_id": "20261223T175545Z",
+  "run_id": "20261223T230842Z",
   "mission_key": "toyohashi_drum_lesson_rental_20260830",
-  "started_at": "2026-12-23T17:55:45.457414Z",
+  "started_at": "2026-12-23T23:08:42.178430Z",
   "status": "STOPPED",
   "enabled": false,
   "worker": "github-actions",
@@ -18,5 +18,5 @@
   "errors": [],
   "new_urls": [],
   "top_candidates": [],
-  "finished_at": "2026-12-23T17:55:45.457422Z"
+  "finished_at": "2026-12-23T23:08:42.178441Z"
 }
